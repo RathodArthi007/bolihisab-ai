@@ -1,0 +1,402 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #f1f5f9;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #111c2e;
+  border-bottom: 1px solid #263449;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  background: #16a36a;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.brand h1 {
+  font-size: 21px;
+}
+
+.brand p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.status {
+  color: #4ade80;
+  font-size: 13px;
+}
+
+.main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #123c35, #172b40);
+  border: 1px solid #245747;
+  padding: 35px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  color: #4ade80;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  max-width: 550px;
+  margin-bottom: 12px;
+}
+
+.welcome p:last-child {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card, .voice-card, .history-card {
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  padding: 25px;
+}
+
+.stat-card p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  color: #4ade80;
+  margin: 12px 0;
+}
+
+.stat-card span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.voice-card {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.voice-card h2, .history-card h2 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.helper {
+  color: #94a3b8;
+  margin-bottom: 22px;
+}
+
+.voice-card label {
+  display: block;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.voice-card select {
+  background: #0b1120;
+  color: white;
+  border: 1px solid #475569;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.mic-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 5px auto 12px;
+  border: 5px solid #28684c;
+  background: #126b48;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.mic-button span {
+  font-size: 38px;
+}
+
+.mic-button:hover, .mic-button.active {
+  background: #15945e;
+  transform: scale(1.04);
+}
+
+.mic-button:disabled {
+  opacity: 0.8;
+  cursor: wait;
+}
+
+.voice-note {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #64748b;
+  font-size: 11px;
+  margin: 20px 0;
+}
+
+.divider::before, .divider::after {
+  content: "";
+  height: 1px;
+  background: #334155;
+  flex: 1;
+}
+
+.voice-card form {
+  display: flex;
+  gap: 10px;
+}
+
+.voice-card input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border-radius: 8px;
+  background: #0b1120;
+  border: 1px solid #475569;
+  color: white;
+  outline: none;
+}
+
+.voice-card input:focus {
+  border-color: #4ade80;
+}
+
+.submit-button, .actions button {
+  border: none;
+  background: #16a36a;
+  color: white;
+  border-radius: 8px;
+  padding: 13px 18px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.message {
+  color: #4ade80;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.confirmation {
+  text-align: left;
+  margin-top: 25px;
+  padding: 20px;
+  background: #172b40;
+  border: 1px solid #16a36a;
+  border-radius: 12px;
+}
+
+.confirmation h3 {
+  margin-bottom: 15px;
+}
+
+.confirmation p {
+  margin: 10px 0;
+  color: #cbd5e1;
+}
+
+.confirmation strong {
+  color: #4ade80;
+}
+
+.confirm-note {
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.actions .cancel {
+  background: #475569;
+}
+
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.history-heading span {
+  color: #4ade80;
+  font-size: 13px;
+}
+
+.empty {
+  text-align: center;
+  padding: 35px 10px;
+  color: #94a3b8;
+}
+
+.empty span {
+  font-size: 35px;
+}
+
+.empty h3 {
+  color: white;
+  margin: 12px 0;
+}
+
+.empty p {
+  font-size: 13px;
+}
+
+.transaction {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 0;
+  border-top: 1px solid #263449;
+}
+
+.transaction-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #164e3b;
+  color: #4ade80;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.transaction-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.transaction-info span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.amount {
+  color: #4ade80;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  padding: 30px 10px;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 15px;
+  }
+
+  .brand h1 {
+    font-size: 17px;
+  }
+
+  .status {
+    font-size: 10px;
+  }
+
+  .main {
+    padding: 20px 12px;
+  }
+
+  .welcome {
+    padding: 24px;
+  }
+
+  .welcome h2 {
+    font-size: 24px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .voice-card, .history-card {
+    padding: 18px;
+  }
+
+  .voice-card form {
+    flex-direction: column;
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+
+  .amount {
+    font-size: 13px;
+  }
+}
