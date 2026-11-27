@@ -1,16 +1,116 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# BoliHisab AI
+### Your Business. Your Voice. Your हिसाब.
 
-Currently, two official plugins are available:
+BoliHisab AI is a voice-first sales recording prototype designed to help small shopkeepers and street vendors record daily sales easily.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Instead of typing everything, users can speak a sales command, review the details, and save the transaction.
 
-## React Compiler
+## Problem
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Many small business owners record sales using notebooks or memory. Typing into complicated applications can be difficult while serving customers.
 
-## Expanding the ESLint configuration
+## Solution
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+BoliHisab AI provides a simple voice-first interface that allows users to:
+
+- Record sales using voice commands.
+- Enter sales using text as an alternative.
+- Review and confirm sales before saving.
+- View total recorded sales for the day.
+- View previous transactions.
+
+## Example Voice Command
+
+"I sold rice for 500 rupees."
+
+The application identifies the product and amount, displays a confirmation, and saves the sale after the user approves it.
+
+## Technology Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Browser Speech Recognition API
+- Browser Speech Synthesis API
+- Local Storage
+- Docker
+
+## Supported Prototype Languages
+
+- English (India)
+- Hindi (India)
+
+Additional Indian languages, including Marathi, Telugu, Lambadi, Kannada, Tamil, Gujarati and Bengali, are planned for future development and testing.
+
+## Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/RathodArthi007/bolihisab-ai.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd bolihisab-ai
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the application:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Run Using Docker
+
+Make sure Docker Desktop is running.
+
+Run:
+
+```bash
+docker compose up --build
+```
+
+Open:
+
+http://localhost:5173
+
+## Data Storage
+
+This prototype uses browser Local Storage to save sales on the same browser and device.
+
+It does not currently use a cloud database or provide cross-device synchronization.
+
+## Current Limitations
+
+- Voice recognition depends on browser and device support.
+- English and Hindi are the currently configured prototype languages.
+- Sales data is stored locally in the browser.
+- The prototype records sales but does not calculate actual profit.
+
+## Future Improvements
+
+- Support more Indian regional languages.
+- Add customer credit and inventory management.
+- Add cloud database synchronization.
+- Generate daily and monthly business reports.
+- Improve voice recognition for regional accents.
+
+## Project Goal
+
+To make everyday business record-keeping simpler and more accessible through voice technology.
+
+---
+
+**BoliHisab AI — Your Business. Your Voice. Your हिसाब.**
